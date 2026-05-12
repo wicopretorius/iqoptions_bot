@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[oc]
+build/
+dist/
+*.egg-info
+.venv/
+
+# Secrets
+.env
+.env.*
+/config.py
+
+# Trade logs
+trades.csv
+hunt_trades.csv
+hunt_notes.csv
+adaptive_trades.csv
+research_trades.csv
+research_summary.csv
+research_analysis.csv
+scan_log.csv
+*.log
+
+# Historical data (potentially large)
+historical_data/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/

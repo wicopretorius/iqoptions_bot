@@ -1,0 +1,53 @@
+[project]
+name = "binary-trader"
+version = "0.1.0"
+description = "Binary options trading with machine learning"
+readme = "README.md"
+authors = [
+    { email = "wico.pretorius@gmail.com" }
+]
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "aiohttp>=3.9.0",
+    "google-genai>=0.1.0",
+    "iqoption-async>=0.0.1",
+    "pytz>=2024.0",
+    "websockets>=12.0",
+    "jupyter>=1.1.1",
+    "matplotlib>=3.10.9",
+    "numpy>=1.24",
+    "openai>=1.0.0",
+    "pandas>=3.0.2",
+    "pandas-ta>=0.3.14b0",
+    "python-dotenv>=1.0.0",
+    "scikit-learn>=1.8.0",
+    "seaborn>=0.13.2",
+]
+
+[dependency-groups]
+dev = [
+    "pylint>=4.0.5",
+    "pytest>=9.0.3",
+    "pytest-cov>=7.1.0",
+]
+
+[project.scripts]
+binary-trader = "binary_trader.main:main"
+
+[build-system]
+requires = ["uv_build>=0.11.12,<0.12.0"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.pylint.main]
+ignore = ["tests"]
+[tool.pylint.messages_control]
+disable = ["C0114", "C0115", "C0116", "R0801", "R0903", "R0902", "R1732", "W0718", "W0611"]
+
+[tool.coverage.run]
+source = ["src/binary_trader"]
+[tool.coverage.report]
+exclude_also = ["if __name__ == .__main__.:"]

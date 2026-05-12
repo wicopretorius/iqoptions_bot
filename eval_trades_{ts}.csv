@@ -1,0 +1,1 @@
+timestamp,run_id,asset,cycle,ds_signal,gm_signal,agreed,traded,order_id,win,pnl,balance,price,rsi,macd_line,macd_signal,macd_histogram,bb_upper,bb_middle,bb_lower,atr,stoch_k,stoch_d,cci,mfi,adx,dip,dim,last_closes,volume_ratio,prompt,ds_raw,gm_raw
